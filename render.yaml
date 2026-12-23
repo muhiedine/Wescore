@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: wescore-api-72030135
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: node init-db.js && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: FRONTEND_URL
+        value: https://muhiedine.github.io
+      - key: DB_SSL
+        value: "true"
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false

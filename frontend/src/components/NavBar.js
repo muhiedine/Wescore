@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/NavBar.css';
-function NavBar() {
+function NavBar({ user, signOut }) {
   const [openLinks, setOpenLinks] = useState(false);
   const toggleNavbar = () => setOpenLinks(!openLinks);
   const closeNavbar = () => setOpenLinks(false);
@@ -16,6 +16,9 @@ function NavBar() {
           <Link to="/standings">Standings</Link>
           <Link to="/features">Features</Link>
           
+          <Link to="/account" onClick={closeNavbar}>Rosters</Link>
+          {user ? <button className="logout" onClick={() => { closeNavbar(); signOut(); }}>Sign out</button>
+            : <Link to="/login" onClick={closeNavbar}>Sign in</Link>}
           <Link className="nav-contact" to="/contact">Contact us</Link>
         </div>
         <button className="mobile-menu-button" type="button" onClick={toggleNavbar}>
@@ -30,6 +33,9 @@ function NavBar() {
         <Link to="/standings" onClick={closeNavbar}>Standings</Link>
         <Link to="/features" onClick={closeNavbar}>Features</Link>
         
+        <Link to="/account" onClick={closeNavbar}>Rosters</Link>
+          {user ? <button className="logout" onClick={() => { closeNavbar(); signOut(); }}>Sign out</button>
+            : <Link to="/login" onClick={closeNavbar}>Sign in</Link>}
         <Link to="/contact" onClick={closeNavbar}>Contact</Link>
       </div>
     </nav>;

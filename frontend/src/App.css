@@ -1001,3 +1001,22 @@
     transform: none !important;
   }
 }
+
+.account-box { max-width: 520px; margin: auto; }
+.roster { text-align: center; }
+.roster h2, .roster p, .roster .table-scroll { margin: 18px auto; }
+.roster table { margin: auto; }
+.roster td, .roster th { padding: 5px; }
+.roster form { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 20px auto; }
+.roster input, .roster select { max-width: 100%; }
+.roster button { cursor: pointer; }
+[role="alert"] { color: crimson; text-align: center; }
+
+.nav-links { gap: 16px; }
+.logout { color: #d4e3d9; background: transparent; border: 0; font-weight: bold; cursor: pointer; }
+.mobile-links .logout { text-align: left; padding: 11px; }
+.account-box { margin: 0 auto; }
+.account-box .text-link { display: inline-block; margin-top: 20px; }
+.roster td { overflow-wrap: anywhere; min-width: 85px; }
+.roster input[type=number] { width: 6em; }
+.roster .table-scroll { max-width: 100%; }

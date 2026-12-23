@@ -2,9 +2,10 @@
   "name": "wescore",
   "version": "1.0.0",
   "private": true,
-  "description": "CSCI426 Phase 1 - WeScore football frontend",
-  "homepage": "https://muhiedine.github.io/Wescore",
+  "description": "CSCI426 Phase 2 - WeScore football frontend",
+  "homepage": "/",
   "dependencies": {
+    "axios": "^1.22.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.30.1",

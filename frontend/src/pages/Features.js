@@ -10,7 +10,7 @@ function Features() {
   }, {
     no: '02',
     title: 'Team directory',
-    text: 'Explore eight fictional clubs and instantly search for the one you want.',
+    text: 'Explore fictional clubs and instantly search for the one you want.',
     path: '/teams',
     action: 'View teams'
   }, {

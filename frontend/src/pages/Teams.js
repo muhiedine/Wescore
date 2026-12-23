@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
-import { TeamsList } from '../data/TeamsList';
 
-function Teams() {
+function Teams({ TeamsList }) {
   const [search, setSearch] = useState('');
   const [savedOnly, setSavedOnly] = useState(false);
 
@@ -59,7 +58,7 @@ function Teams() {
           </h2>
 
           <p>
-            Browse Eight Clubs
+            Browse Clubs
             And Save Your Favourites.
           </p>
         </div>
@@ -117,7 +116,7 @@ function Teams() {
                   key={team.id}
                 >
                   <div
-                    className={'team-emblem ' + team.group}
+                    className={'team-emblem ' + ['alpha','beta','gamma','delta','epsilon','zeta','eta','theta'][(team.id - 1) % 8]}
                   >
                     {team.code}
                   </div>
@@ -129,38 +128,6 @@ function Teams() {
                   <p>
                     {team.city}
                   </p>
-
-                  <div className="team-stats">
-                    <div>
-                      <strong>
-                        {team.played}
-                      </strong>
-
-                      <small>
-                        Played
-                      </small>
-                    </div>
-
-                    <div>
-                      <strong>
-                        {team.won}
-                      </strong>
-
-                      <small>
-                        Wins
-                      </small>
-                    </div>
-
-                    <div>
-                      <strong>
-                        {team.points}
-                      </strong>
-
-                      <small>
-                        Pts
-                      </small>
-                    </div>
-                  </div>
 
                   <button
                     type="button"

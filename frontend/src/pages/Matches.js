@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import MatchCard from '../components/MatchCard';
-import { MatchesList } from '../data/MatchesList';
 
-function Matches() {
+function Matches({ MatchesList }) {
   const [search, setSearch] = useState('');
   const [status, setStatus] = useState('All');
   const [order, setOrder] = useState('Soonest first');
@@ -63,8 +62,8 @@ function Matches() {
   const displayedMatches = [...filteredMatches].sort(
     (a, b) =>
       order === 'Soonest first'
-        ? a.date.localeCompare(b.date)
-        : b.date.localeCompare(a.date)
+        ? (a.date + a.time).localeCompare(b.date + b.time)
+        : (b.date + b.time).localeCompare(a.date + a.time)
   );
 
   return (
@@ -116,8 +115,9 @@ function Matches() {
                 onChange={(e) => setStatus(e.target.value)}
               >
                 <option>All</option>
-                <option>Upcoming</option>
-                <option>Completed</option>
+                <option>Scheduled</option>
+                <option>Live</option>
+                <option>Finished</option>
               </select>
             </div>
 

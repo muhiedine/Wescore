@@ -7,12 +7,12 @@ function MatchCard({
   return <div className="match-card">
       <div className="match-topline">
         <p>{match.competition}</p>
-        <p className={match.status === 'Completed' ? 'status completed' : 'status'}>{match.status}</p>
+        <p className={match.status === 'Finished' ? 'status completed' : 'status'}>{match.status}</p>
       </div>
       <div className="match-teams">
         <div className="club"><div className="club-crest">{match.homeCode}</div><h3>{match.home}</h3></div>
         <div className="match-score">
-          {match.status === 'Completed' ? <strong>{match.homeScore} : {match.awayScore}</strong> : <strong>VS</strong>}
+          {match.status !== 'Scheduled' ? <strong>{match.homeScore} : {match.awayScore}</strong> : <strong>VS</strong>}
           <p>{match.date}</p>
           <p>{match.time}</p>
         </div>
