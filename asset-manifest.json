@@ -1,13 +1,11 @@
 {
   "files": {
-    "main.css": "/Wescore/static/css/main.6f3a30f3.css",
-    "main.js": "/Wescore/static/js/main.2de71498.js",
-    "index.html": "/Wescore/index.html",
-    "main.6f3a30f3.css.map": "/Wescore/static/css/main.6f3a30f3.css.map",
-    "main.2de71498.js.map": "/Wescore/static/js/main.2de71498.js.map"
+    "main.css": "/Wescore/static/css/main.97e31e38.css",
+    "main.js": "/Wescore/static/js/main.831937ea.js",
+    "index.html": "/Wescore/index.html"
   },
   "entrypoints": [
-    "static/css/main.6f3a30f3.css",
-    "static/js/main.2de71498.js"
+    "static/css/main.97e31e38.css",
+    "static/js/main.831937ea.js"
   ]
 }
