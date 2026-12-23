@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "/Wescore/phase-2/static/css/main.97e31e38.css",
+    "main.js": "/Wescore/phase-2/static/js/main.8d0027e8.js",
+    "index.html": "/Wescore/phase-2/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.97e31e38.css",
+    "static/js/main.8d0027e8.js"
+  ]
+}
