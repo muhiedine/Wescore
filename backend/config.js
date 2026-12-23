@@ -11,6 +11,7 @@ const db = mysql.createPool({
     verifyIdentity: true,
     ca: process.env.DB_CA?.replace(/\\n/g, "\n")
   } : undefined,
+  connectionLimit: 4,
   dateStrings: true
 });
 

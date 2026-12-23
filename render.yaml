@@ -5,7 +5,7 @@ services:
     plan: free
     rootDir: backend
     buildCommand: npm ci
-    startCommand: node init-db.js && npm start
+    startCommand: npm start
     healthCheckPath: /health
     envVars:
       - key: FRONTEND_URL

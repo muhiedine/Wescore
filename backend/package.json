@@ -1,1 +1,1 @@
-{"name":"wescore-backend","private":true,"type":"module","scripts":{"start":"node server.js"},"dependencies":{"express":"5.3.0","cors":"2.8.6","mysql2":"3.26.1"}}
+{"name":"wescore-backend","private":true,"type":"module","scripts":{"prestart":"node init-db.js","start":"node server.js"},"dependencies":{"express":"5.3.0","cors":"2.8.6","mysql2":"3.26.1"}}
