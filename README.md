@@ -54,11 +54,11 @@ Sign in again. No password is seeded. The server stores a salted scrypt hash. A 
 ![Recorded standings](docs/phase2/standings.png)
 ![Mobile roster](docs/phase2/mobile.png)
 
-The project uses the CSCI426 roster, database and Axios examples. Phase 2 extends them with editing, validation, password hashing and role checks. [Phase 2 preview](https://muhiedine.github.io/Wescore/phase-2/) keeps accounts and league requests disabled until a verified API is configured.
+The project uses the CSCI426 roster, database and Axios examples. Phase 2 extends them with editing, validation, password hashing and role checks. [Open WeScore Phase 2](https://muhiedine.github.io/Wescore/) on GitHub Pages. The [Render API](https://wescore-api-72030135.onrender.com/health) connects to MySQL on Filess.io. The free server may take a minute to wake up after inactivity.
 
 ## Hosting
 
-Deploy render.yaml as a Render Blueprint with an empty dedicated hosted MySQL database. Enter DB_HOST, DB_PORT, DB_NAME, DB_USER and DB_PASSWORD privately in Render. For a private certificate authority, add DB_CA with the provider PEM certificate. Startup creates the tables and seeds an empty league. Check /health, /api/teams and /api/matches before enabling the frontend.
+Deploy render.yaml as a Render Blueprint with an empty dedicated hosted MySQL database. Enter DB_HOST, DB_PORT, DB_NAME, DB_USER and DB_PASSWORD privately in Render. Set DB_SSL=true and FRONTEND_URL=https://muhiedine.github.io for this deployment. For a private certificate authority, add DB_CA with the provider PEM certificate. Startup creates the tables and seeds an empty league. Check /health, /api/teams and /api/matches before enabling the frontend.
 
 Build frontend with PUBLIC_URL=/Wescore and REACT_APP_API_URL set to the verified HTTPS service origin without a trailing slash. Copy build/index.html into each route directory as index.html for direct navigation, then publish the build contents to gh-pages.
 
